@@ -4,3 +4,5 @@ numpy
 pandas
 pyarrow
 huggingface_hub
+tensorflow
+plotly
