@@ -1,0 +1,6 @@
+streamlit>=1.40
+plotly>=5.24
+numpy
+pandas
+pyarrow
+huggingface_hub
